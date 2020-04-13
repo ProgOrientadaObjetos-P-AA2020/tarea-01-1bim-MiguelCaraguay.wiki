@@ -14,9 +14,9 @@
  ### 8. El Software estará instalado y listo para su uso.
 
 # Funciones del Uso del Software DIA UML.
- -- Puede emplearse para dibujar diferentes tipos de diagramas como diagramas de entidad-relación, de UML, de flujo, de redes, de circuitos electrónicos, etc.
- -- Este Software cuenta con múltiples herramientas las cuales permiten añadir formas o componentes para realizar un diagrama
- -- Estos diagramas ayudan a obtener una fácil comprensión de como se va a ejecutar nuestro código,.
- -- Este software ayuda en la visualización de los pasos a seguir de nuestro algoritmo, esta visualización permite que las personas puedan entender este algoritmo en lenguaje natural
- -- En caso que las herramientas que no satisfagan las necesidades del usuario, DIA nos permite agregar nuevas herramientas o formas para que cumplan con una función especifica.
+ 1. Puede emplearse para dibujar diferentes tipos de diagramas como diagramas de entidad-relación, de UML, de flujo, de redes, de circuitos electrónicos, etc.
+ 2. Este Software cuenta con múltiples herramientas las cuales permiten añadir formas o componentes para realizar un diagrama.
+ 3. Estos diagramas ayudan a obtener una fácil comprensión de como se va a ejecutar nuestro código.
+ 4. Este software ayuda en la visualización de los pasos a seguir de nuestro algoritmo, esta visualización permite que las personas puedan entender este algoritmo en lenguaje natural.
+ 5. En caso que las herramientas que no satisfagan las necesidades del usuario, DIA nos permite agregar nuevas herramientas o formas para que cumplan con una función especifica.
 
